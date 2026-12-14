@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tile Match</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hud">
+      <span class="game-title">Tile Match</span>
+      <div class="hud-stats">
+        <div class="stat"><span class="stat-label">Moves</span><span id="movesVal" class="stat-value">0</span></div>
+        <div class="stat"><span class="stat-label">Pairs</span><span id="pairsVal" class="stat-value">0/8</span></div>
+        <div class="stat"><span class="stat-label">Best</span><span id="bestVal" class="stat-value">--</span></div>
+      </div>
+      <div class="hud-actions">
+        <button id="restartBtn" class="btn-primary" type="button">New Deal</button>
+      </div>
+    </header>
+
+    <div class="controls-bar">
+      <div id="sizeGroup" class="segmented">
+        <button type="button" class="seg-btn active" data-pairs="8">4×4 · 8 Pairs</button>
+        <button type="button" class="seg-btn" data-pairs="12">6×4 · 12 Pairs</button>
+      </div>
+      <span id="statusText" class="status-text">Match all geometric symbol pairs.</span>
+    </div>
+
+    <main id="board" class="board cols-4" aria-label="Memory Tile Board"></main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

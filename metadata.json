@@ -1,0 +1,6 @@
+{
+  "name": "ArcadeDeck",
+  "description": "A sorted JSON-driven iframe hub for standalone HTML, JS, and CSS games, music, video, and community chat sites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

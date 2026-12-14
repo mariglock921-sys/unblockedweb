@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseFM — Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">PulseFM</div>
+      <nav class="nav-group">
+        <button class="nav-btn active" data-filter="all" type="button">All Tracks</button>
+        <button class="nav-btn" data-filter="Focus" type="button">Focus</button>
+        <button class="nav-btn" data-filter="Electronic" type="button">Electronic</button>
+        <button class="nav-btn" data-filter="Retro" type="button">Retro</button>
+        <button class="nav-btn" data-filter="favorites" type="button">Favorites</button>
+      </nav>
+      <div class="visualizer-box">
+        <span class="vis-label">Live Spectrum</span>
+        <canvas id="visCanvas" width="220" height="84"></canvas>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <input id="searchInput" type="search" placeholder="Search tracks or artists..." aria-label="Search tracks" />
+        <div class="topbar-meta" id="libraryCount">6 tracks</div>
+      </header>
+
+      <section class="now-banner">
+        <div id="coverArt" class="cover-art"></div>
+        <div class="now-info">
+          <div id="nowGenre" class="now-kicker">Focus · 84 BPM</div>
+          <h1 id="nowTitle">Late Night Lo-Fi</h1>
+          <p id="nowArtist">Kaito Beats · Warm Rhodes &amp; Vinyl Crackle</p>
+          <div class="now-actions">
+            <button id="heroPlayBtn" class="btn-primary" type="button">Play Track</button>
+            <button id="heroFavBtn" class="btn-secondary" type="button">Save Favorite</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="tracklist-wrap">
+        <table class="tracklist">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Title</th>
+              <th>Genre</th>
+              <th>BPM</th>
+              <th>Duration</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="trackTableBody"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="player-bar">
+      <div class="player-track">
+        <div id="miniArt" class="mini-art"></div>
+        <div class="mini-meta">
+          <div id="barTitle" class="bar-title">Late Night Lo-Fi</div>
+          <div id="barArtist" class="bar-artist">Kaito Beats</div>
+        </div>
+      </div>
+
+      <div class="player-center">
+        <div class="transport">
+          <button id="shuffleBtn" class="icon-btn" type="button" title="Shuffle">Shuffle</button>
+          <button id="prevBtn" class="icon-btn" type="button" title="Previous">Prev</button>
+          <button id="playPauseBtn" class="play-btn" type="button">Play</button>
+          <button id="nextBtn" class="icon-btn" type="button" title="Next">Next</button>
+          <button id="loopBtn" class="icon-btn" type="button" title="Loop">Loop</button>
+        </div>
+        <div class="scrubber-row">
+          <span id="timeCurrent" class="time-text">0:00</span>
+          <input id="progressSlider" type="range" min="0" max="100" value="0" aria-label="Track progress" />
+          <span id="timeTotal" class="time-text">2:24</span>
+        </div>
+      </div>
+
+      <div class="player-volume">
+        <span class="vol-label">Vol</span>
+        <input id="volumeSlider" type="range" min="0" max="100" value="70" aria-label="Volume" />
+      </div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

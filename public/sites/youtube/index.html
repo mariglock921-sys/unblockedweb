@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StreamBox — Video Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <header class="header">
+      <div class="brand">StreamBox</div>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="Search videos or paste YouTube URL..." aria-label="Search or load YouTube URL" />
+        <button id="loadUrlBtn" class="btn-secondary" type="button">Load URL</button>
+      </div>
+      <div class="filter-tabs" id="catTabs">
+        <button type="button" class="tab-btn active" data-cat="All">All</button>
+        <button type="button" class="tab-btn" data-cat="Music">Music</button>
+        <button type="button" class="tab-btn" data-cat="Gaming">Gaming</button>
+        <button type="button" class="tab-btn" data-cat="Visuals">Visuals</button>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="watch-col">
+        <div class="player-frame" id="playerFrame">
+          <canvas id="videoCanvas" width="800" height="450"></canvas>
+          <iframe id="ytEmbed" class="yt-embed hidden" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="External Video Player"></iframe>
+          <div id="customControls" class="controls-overlay">
+            <input id="timeline" type="range" min="0" max="100" value="0" aria-label="Video timeline" />
+            <div class="controls-row">
+              <div class="ctrl-left">
+                <button id="playBtn" class="ctrl-btn" type="button">Play</button>
+                <button id="muteBtn" class="ctrl-btn" type="button">Audio: On</button>
+                <span id="timeLabel" class="time-label">0:00 / 1:30</span>
+              </div>
+              <div class="ctrl-right">
+                <button id="speedBtn" class="ctrl-btn" type="button">1.0x</button>
+                <button id="returnBuiltInBtn" class="ctrl-btn hidden" type="button">Back to Built-in</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-details">
+          <h1 id="vidTitle">Midnight Tokyo Rain Walk</h1>
+          <div class="video-meta-row">
+            <div class="channel-block">
+              <div id="channelAvatar" class="channel-avatar">ST</div>
+              <div>
+                <div id="channelName" class="channel-name">StreetLens</div>
+                <div id="vidStats" class="vid-stats">142K views · 3 days ago</div>
+              </div>
+              <button id="subBtn" class="btn-primary" type="button">Subscribe</button>
+            </div>
+            <div class="action-buttons">
+              <button id="likeBtn" class="btn-secondary" type="button">Like (1.2K)</button>
+              <button id="saveBtn" class="btn-secondary" type="button">Save</button>
+            </div>
+          </div>
+          <p id="vidDesc" class="vid-desc">Procedural animated visual loop with gentle rainfall audio synthesis. Click Play to stream directly in the browser.</p>
+        </div>
+
+        <section class="comments-section">
+          <h2 id="commentsHeader">Comments</h2>
+          <form id="commentForm" class="comment-form">
+            <input id="commentInput" type="text" placeholder="Add a public comment..." required />
+            <button class="btn-primary" type="submit">Post</button>
+          </form>
+          <div id="commentList" class="comment-list"></div>
+        </section>
+      </section>
+
+      <aside class="queue-col">
+        <h2 class="queue-heading">Up Next</h2>
+        <div id="queueList" class="queue-list"></div>
+      </aside>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

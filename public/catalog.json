@@ -1,0 +1,90 @@
+{
+  "catalogVersion": "1.0",
+  "sortedBy": "sortOrder",
+  "items": [
+    {
+      "id": "grid-snake",
+      "sortOrder": 1,
+      "title": "Grid Snake",
+      "category": "Games",
+      "subgenre": "Arcade",
+      "description": "Classic grid-based snake with adjustable speed tiers, synthesized Web Audio FX, and saved high scores.",
+      "iframeSrc": "/sites/snake/index.html",
+      "coverImage": "/src/assets/images/cover_snake_arcade_1797284214614.jpg",
+      "allow": "autoplay",
+      "featured": true
+    },
+    {
+      "id": "brick-breaker",
+      "sortOrder": 2,
+      "title": "Brick Breaker",
+      "category": "Games",
+      "subgenre": "Arcade",
+      "description": "Mouse and keyboard paddle breakout with multi-tier brick rows, three lives, and fast mode.",
+      "iframeSrc": "/sites/brick-breaker/index.html",
+      "coverImage": "/src/assets/images/cover_brick_breaker_1797284214484.jpg",
+      "allow": "autoplay",
+      "featured": false
+    },
+    {
+      "id": "minesweeper",
+      "sortOrder": 3,
+      "title": "Minesweeper",
+      "category": "Games",
+      "subgenre": "Logic Puzzle",
+      "description": "First-click safe mine grid with flood reveal, right-click flagging, and touch Flag Mode.",
+      "iframeSrc": "/sites/minesweeper/index.html",
+      "coverImage": "/src/assets/images/cover_minesweeper_grid_1797284215027.jpg",
+      "allow": "",
+      "featured": false
+    },
+    {
+      "id": "tile-match",
+      "sortOrder": 4,
+      "title": "Tile Match",
+      "category": "Games",
+      "subgenre": "Memory",
+      "description": "Geometric symbol pair matching board in 4x4 and 6x4 layouts with best-move tracking.",
+      "iframeSrc": "/sites/memory-match/index.html",
+      "coverImage": "",
+      "allow": "",
+      "featured": false
+    },
+    {
+      "id": "pulse-fm",
+      "sortOrder": 5,
+      "title": "PulseFM",
+      "category": "Music",
+      "subgenre": "Audio Player",
+      "description": "Multi-track Web Audio synthesizer music player with live frequency spectrum, queue, and favorites.",
+      "iframeSrc": "/sites/music/index.html",
+      "coverImage": "/src/assets/images/cover_music_studio_1797284215895.jpg",
+      "allow": "autoplay",
+      "featured": true
+    },
+    {
+      "id": "stream-box",
+      "sortOrder": 6,
+      "title": "StreamBox",
+      "category": "Video",
+      "subgenre": "YouTube-Style Hub",
+      "description": "Widescreen video player with interactive animated channels, external YouTube embed loader, and comments.",
+      "iframeSrc": "/sites/youtube/index.html",
+      "coverImage": "/src/assets/images/cover_video_stream_1797284215910.jpg",
+      "allow": "autoplay; encrypted-media; picture-in-picture",
+      "featured": true
+    },
+    {
+      "id": "guild-hall",
+      "sortOrder": 7,
+      "title": "GuildHall",
+      "category": "Chat",
+      "subgenre": "Discord-Style Rooms",
+      "description": "Multi-server channel chat with replies, message reactions, member directory, and local persistence.",
+      "iframeSrc": "/sites/discord/index.html",
+      "coverImage": "/src/assets/images/cover_guild_chat_1797284215968.jpg",
+      "allow": "",
+      "featured": false
+    }
+  ]
+}

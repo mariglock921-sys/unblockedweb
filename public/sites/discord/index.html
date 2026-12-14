@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GuildHall — Community Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="discord-shell">
+    <aside class="server-rail" id="serverRail" aria-label="Servers"></aside>
+
+    <aside class="channel-pane">
+      <header class="server-header">
+        <span id="serverName">Arcade Commons</span>
+      </header>
+      <div id="channelList" class="channel-list"></div>
+      <div class="user-dock">
+        <div class="user-avatar">YU</div>
+        <div class="user-meta">
+          <input id="usernameInput" class="username-input" type="text" value="PlayerOne" aria-label="Display name" />
+          <select id="statusSelect" class="status-select" aria-label="Presence status">
+            <option value="Online">Online</option>
+            <option value="In Game">In Game</option>
+            <option value="Idle">Idle</option>
+          </select>
+        </div>
+      </div>
+    </aside>
+
+    <main class="chat-pane">
+      <header class="chat-header">
+        <div>
+          <h1 id="channelTitle"># general</h1>
+          <span id="channelTopic" class="channel-topic">Main hangout for games, music, and video links.</span>
+        </div>
+        <button id="clearChannelBtn" class="btn-secondary" type="button">Reset Feed</button>
+      </header>
+
+      <div id="messageFeed" class="message-feed" aria-live="polite"></div>
+
+      <form id="composerForm" class="composer-wrap">
+        <div id="replyBar" class="reply-bar hidden">
+          <span id="replyText"></span>
+          <button id="cancelReplyBtn" type="button">Cancel</button>
+        </div>
+        <div class="composer-row">
+          <input id="messageInput" type="text" placeholder="Message #general" autocomplete="off" required />
+          <button class="btn-primary" type="submit">Send</button>
+        </div>
+      </form>
+    </main>
+
+    <aside class="members-pane">
+      <h2 class="members-heading">Members</h2>
+      <div id="membersList" class="members-list"></div>
+    </aside>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

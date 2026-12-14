@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grid Snake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hud">
+      <div class="hud-left">
+        <span class="game-title">Grid Snake</span>
+      </div>
+      <div class="hud-stats">
+        <div class="stat">
+          <span class="stat-label">Score</span>
+          <span id="scoreVal" class="stat-value">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Best</span>
+          <span id="bestVal" class="stat-value">0</span>
+        </div>
+      </div>
+      <div class="hud-actions">
+        <button id="pauseBtn" class="btn-secondary" type="button" disabled>Pause</button>
+        <button id="muteBtn" class="btn-secondary" type="button">Sound: On</button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <div class="board-wrap">
+        <canvas id="gameCanvas" width="480" height="480" aria-label="Snake Game Board"></canvas>
+
+        <div id="overlayMenu" class="overlay">
+          <div class="overlay-card">
+            <h1 id="overlayTitle">Grid Snake</h1>
+            <p id="overlayDesc">Collect apples without colliding into the walls or your own tail. Use Arrow keys or WASD.</p>
+            <div id="speedSelector" class="segmented">
+              <button type="button" class="seg-btn" data-speed="140">Chill</button>
+              <button type="button" class="seg-btn active" data-speed="105">Standard</button>
+              <button type="button" class="seg-btn" data-speed="72">Turbo</button>
+            </div>
+            <button id="startBtn" class="btn-primary" type="button">Start Game</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dpad" aria-label="Direction Controls">
+        <button type="button" class="dpad-btn up" data-dir="UP" aria-label="Move Up">▲</button>
+        <div class="dpad-row">
+          <button type="button" class="dpad-btn" data-dir="LEFT" aria-label="Move Left">◀</button>
+          <button type="button" class="dpad-btn" data-dir="DOWN" aria-label="Move Down">▼</button>
+          <button type="button" class="dpad-btn" data-dir="RIGHT" aria-label="Move Right">▶</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

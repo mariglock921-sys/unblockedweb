@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minesweeper</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hud">
+      <span class="game-title">Minesweeper</span>
+      <div class="hud-stats">
+        <div class="stat"><span class="stat-label">Mines</span><span id="minesLeft" class="stat-value">10</span></div>
+        <div class="stat"><span class="stat-label">Time</span><span id="timerVal" class="stat-value">0s</span></div>
+      </div>
+      <div class="hud-actions">
+        <button id="flagModeBtn" class="btn-secondary" type="button">Flag Mode: Off</button>
+        <button id="restartBtn" class="btn-primary" type="button">New Board</button>
+      </div>
+    </header>
+
+    <div class="controls-bar">
+      <div id="sizeGroup" class="segmented">
+        <button type="button" class="seg-btn active" data-size="9" data-mines="10">9×9 · 10 Mines</button>
+        <button type="button" class="seg-btn" data-size="13" data-mines="26">13×13 · 26 Mines</button>
+      </div>
+      <span id="statusText" class="status-text">Left-click to reveal · Right-click to flag</span>
+    </div>
+
+    <main class="board-container">
+      <div id="grid" class="grid" role="grid" aria-label="Minesweeper Grid"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
